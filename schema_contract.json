@@ -1,0 +1,10 @@
+{
+  "dataset_id": "string",
+  "commodity": "string",
+  "region": "string",
+  "signal_type": "string",
+  "confidence": "float",
+  "timestamp": "string",
+  "source": "string",
+  "reason": "string"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"fao_market",
+    "region":"global",
+    "signal_type":"demand surge",
+    "confidence":0.0,
+    "timestamp":"1970-01-01 00:00:00.000002019",
+    "source":"signal_engine_v3",
+    "reason":"z=0.00, vol=0.00"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"fao_market",
+    "region":"global",
+    "signal_type":"demand surge",
+    "confidence":0.0,
+    "timestamp":"1970-01-01 00:00:00.000002020",
+    "source":"signal_engine_v3",
+    "reason":"z=0.00, vol=0.00"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"fao_market",
+    "region":"global",
+    "signal_type":"price shock",
+    "confidence":643.33,
+    "timestamp":"1970-01-01 00:00:00.000002021",
+    "source":"signal_engine_v3",
+    "reason":"z=643.33, vol=0.07"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"fao_market",
+    "region":"global",
+    "signal_type":"price shock",
+    "confidence":1039.23,
+    "timestamp":"1970-01-01 00:00:00.000002022",
+    "source":"signal_engine_v3",
+    "reason":"z=1039.23, vol=0.05"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"world_bank",
+    "region":"global",
+    "signal_type":"demand surge",
+    "confidence":0.0,
+    "timestamp":"1970-01-01 00:00:00.000002019",
+    "source":"signal_engine_v3",
+    "reason":"z=0.00, vol=0.00"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"world_bank",
+    "region":"global",
+    "signal_type":"demand surge",
+    "confidence":0.0,
+    "timestamp":"1970-01-01 00:00:00.000002020",
+    "source":"signal_engine_v3",
+    "reason":"z=0.00, vol=0.00"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"world_bank",
+    "region":"global",
+    "signal_type":"price shock",
+    "confidence":643.33,
+    "timestamp":"1970-01-01 00:00:00.000002021",
+    "source":"signal_engine_v3",
+    "reason":"z=643.33, vol=0.07"
+  },
+  {
+    "dataset_id":"samruddhi_test",
+    "commodity":"world_bank",
+    "region":"global",
+    "signal_type":"price shock",
+    "confidence":1039.23,
+    "timestamp":"1970-01-01 00:00:00.000002022",
+    "source":"signal_engine_v3",
+    "reason":"z=1039.23, vol=0.05"
+  }
+]

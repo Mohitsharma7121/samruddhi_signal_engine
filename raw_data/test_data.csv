@@ -1,0 +1,16 @@
+item,value,year,region
+wheat,100,2018,india
+wheat,110,2019,india
+wheat,130,2020,india
+wheat,160,2021,india
+wheat,200,2022,india
+rice,80,2018,india
+rice,82,2019,india
+rice,85,2020,india
+rice,120,2021,india
+rice,150,2022,india
+corn,60,2018,india
+corn,62,2019,india
+corn,65,2020,india
+corn,90,2021,india
+corn,130,2022,india
